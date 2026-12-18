@@ -1,0 +1,43 @@
+table f_meta
+	lineageTag: a98be5c2-039a-4d66-95dd-75da6201f89a
+
+	column Column1
+		dataType: string
+		lineageTag: aa0b1d93-292e-4f28-baf3-75a29fe1781f
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: cdf278bb-b2e9-4c44-92f5-33b87ab61335
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column3
+		dataType: string
+		lineageTag: 2741e15e-f8b6-4bda-9aa1-003c144cae61
+		summarizeBy: none
+		sourceColumn: Column3
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column4
+		dataType: string
+		lineageTag: 377a8634-f5ba-4985-96a7-062f46704cf5
+		summarizeBy: none
+		sourceColumn: Column4
+
+		annotation SummarizationSetBy = Automatic
+
+	partition f_meta = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\picof\OneDrive\Documentos\Jornada_de_Dados\Golden_Labs\02.Dataset\f_meta.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.None])
+				in
+				  Origem
+

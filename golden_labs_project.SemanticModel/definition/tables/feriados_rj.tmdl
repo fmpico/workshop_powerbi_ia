@@ -1,0 +1,35 @@
+table feriados_rj
+	lineageTag: 0a66fb99-47de-4272-b925-95a6c41094ef
+
+	column Column1
+		dataType: string
+		lineageTag: ff3952cd-1fc4-475b-8103-f5c5e694ba1c
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: 870f52b9-e721-46d3-8401-b3a508cc3ce3
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column3
+		dataType: string
+		lineageTag: 9b95e8dc-2696-42c8-8053-45f431c45de1
+		summarizeBy: none
+		sourceColumn: Column3
+
+		annotation SummarizationSetBy = Automatic
+
+	partition feriados_rj = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\picof\OneDrive\Documentos\Jornada_de_Dados\Golden_Labs\02.Dataset\feriados_rj.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.None])
+				in
+				  Origem
+

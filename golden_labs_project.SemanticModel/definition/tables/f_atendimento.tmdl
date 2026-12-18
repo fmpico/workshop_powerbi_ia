@@ -1,0 +1,91 @@
+table f_atendimento
+	lineageTag: bcd43cb4-3da7-40d4-b0b9-28d131c326ab
+
+	column Column1
+		dataType: string
+		lineageTag: e1b84e26-920f-462a-a820-112c8eaedd9f
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: d95f21fa-6fa8-49e9-9483-77d8f5996140
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column3
+		dataType: string
+		lineageTag: 521713c2-1de3-48ce-b03b-adebf93c221b
+		summarizeBy: none
+		sourceColumn: Column3
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column4
+		dataType: string
+		lineageTag: cfd3bf0b-6623-4072-a8c6-2718ce26618f
+		summarizeBy: none
+		sourceColumn: Column4
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column5
+		dataType: string
+		lineageTag: 6007428a-7a90-40cc-bd08-c06f69f2dbd6
+		summarizeBy: none
+		sourceColumn: Column5
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column6
+		dataType: string
+		lineageTag: 8867274a-c5a0-463f-b787-76c3a481cc20
+		summarizeBy: none
+		sourceColumn: Column6
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column7
+		dataType: string
+		lineageTag: 6e7d76ea-8793-41e1-8822-f93dd3ad1e59
+		summarizeBy: none
+		sourceColumn: Column7
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column8
+		dataType: string
+		lineageTag: a1c918f2-4cb9-41f9-a519-c19bbcbfea2f
+		summarizeBy: none
+		sourceColumn: Column8
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column9
+		dataType: string
+		lineageTag: 337d07df-5a61-408f-bb18-3b0a9fe070e5
+		summarizeBy: none
+		sourceColumn: Column9
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column10
+		dataType: string
+		lineageTag: 136b4d74-d331-481e-bda8-19820b6bbb8d
+		summarizeBy: none
+		sourceColumn: Column10
+
+		annotation SummarizationSetBy = Automatic
+
+	partition f_atendimento = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\picof\OneDrive\Documentos\Jornada_de_Dados\Golden_Labs\02.Dataset\f_atendimento.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.None])
+				in
+				  Origem
+

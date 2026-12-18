@@ -1,0 +1,99 @@
+table d_convenio
+	lineageTag: 1bfd9f63-20c3-4e3e-a028-3e7f734a8d2f
+
+	column Column1
+		dataType: string
+		lineageTag: 21e5f455-1e9d-4745-ada9-bdce7d354acd
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: 327f8e36-fd05-47af-b5b0-31ad63bfe3ab
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column3
+		dataType: string
+		lineageTag: 6a76f60e-e4ad-46c5-ae7a-316a5377a4e0
+		summarizeBy: none
+		sourceColumn: Column3
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column4
+		dataType: string
+		lineageTag: 2c239237-d284-4f68-a313-ef7235eec804
+		summarizeBy: none
+		sourceColumn: Column4
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column5
+		dataType: string
+		lineageTag: 379ece1f-1663-4390-b2cc-cee248169f50
+		summarizeBy: none
+		sourceColumn: Column5
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column6
+		dataType: string
+		lineageTag: 14f74ccf-a373-4cec-a377-16f368a7b8de
+		summarizeBy: none
+		sourceColumn: Column6
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column7
+		dataType: string
+		lineageTag: 4f1b28bf-458e-4bbe-b8d0-c07feedc595a
+		summarizeBy: none
+		sourceColumn: Column7
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column8
+		dataType: string
+		lineageTag: d4ffd81a-632a-473c-be81-1b9755fdcb15
+		summarizeBy: none
+		sourceColumn: Column8
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column9
+		dataType: string
+		lineageTag: 17c54052-65bc-4a19-bcec-609176f6f385
+		summarizeBy: none
+		sourceColumn: Column9
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column10
+		dataType: string
+		lineageTag: dc0f69f9-c339-42f0-877d-a74f32c8c792
+		summarizeBy: none
+		sourceColumn: Column10
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column11
+		dataType: string
+		lineageTag: 978c3cd6-f35a-41eb-bf79-b57254e09f36
+		summarizeBy: none
+		sourceColumn: Column11
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_convenio = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\picof\OneDrive\Documentos\Jornada_de_Dados\Golden_Labs\02.Dataset\d_convenio.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.None])
+				in
+				  Origem
+

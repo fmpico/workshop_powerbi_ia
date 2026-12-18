@@ -1,0 +1,75 @@
+table d_unidade
+	lineageTag: 4fc7f515-6334-4750-a913-c4945782ca11
+
+	column Column1
+		dataType: string
+		lineageTag: 5a51ecad-b50e-43b8-b807-2f233d1afd3e
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: 21d84c0a-db91-4b66-9c9d-7f966c06a654
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column3
+		dataType: string
+		lineageTag: 9d460f3c-4c83-42bf-9489-e6598d925684
+		summarizeBy: none
+		sourceColumn: Column3
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column4
+		dataType: string
+		lineageTag: 9ac9a5d3-6859-4d72-8b30-b3633a4940c9
+		summarizeBy: none
+		sourceColumn: Column4
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column5
+		dataType: string
+		lineageTag: bdeb4221-6157-4f23-ac4e-9a477013f51b
+		summarizeBy: none
+		sourceColumn: Column5
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column6
+		dataType: string
+		lineageTag: 3f969f75-be36-4204-82a1-9affa3ec50fc
+		summarizeBy: none
+		sourceColumn: Column6
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column7
+		dataType: string
+		lineageTag: c40688ba-93aa-477a-9504-ea373b78e015
+		summarizeBy: none
+		sourceColumn: Column7
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column8
+		dataType: string
+		lineageTag: c55bcdf8-2f70-4fdf-be30-83fe2c0c5a02
+		summarizeBy: none
+		sourceColumn: Column8
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_unidade = m
+		mode: import
+		source =
+				let
+				  Origem = Csv.Document(File.Contents("C:\Users\picof\OneDrive\Documentos\Jornada_de_Dados\Golden_Labs\02.Dataset\d_unidade.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.None])
+				in
+				  Origem
+

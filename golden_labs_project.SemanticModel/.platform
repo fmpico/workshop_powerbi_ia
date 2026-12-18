@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "golden_lab_project"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d57cdb2f-1fc4-4ffe-ae3d-5b0c312017dd"
+  }
+}
